@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Site oficial dos Gaviões da Fiel, a maior torcida organizada do Corinthians. Paixão, garra e fidelidade!">
+    <title>Gaviões da Fiel</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #000000;
+            color: #FFFFFF;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        header {
+            background: linear-gradient(180deg, #000000, #1a1a1a);
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.7);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        header h1 {
+            font-size: 3em;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-weight: bold;
+        }
+
+        nav {
+            margin-top: 10px;
+        }
+
+        nav a {
+            color: #FFFFFF;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 1.1em;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #d3d3d3;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 30px;
+        }
+
+        .hero {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .hero img {
+            max-width: 350px;
+            height: auto;
+            border: 5px solid #FFFFFF;
+            border-radius: 15px;
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+        }
+
+        .hero img:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 30px rgba(255, 255, 255, 0.6);
+        }
+
+        .carousel {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto 40px;
+            overflow: hidden;
+            border-radius: 10px;
+        }
+
+        .carousel img {
+            width: 100%;
+            height: auto;
+            display: none;
+            transition: opacity 0.5s ease;
+        }
+
+        .carousel img.active {
+            display: block;
+        }
+
+        .carousel-btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: rgba(0, 0, 0, 0.7);
+            color: #FFFFFF;
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+            font-size: 1.5em;
+        }
+
+        .prev {
+            left: 10px;
+        }
+
+        .next {
+            right: 10px;
+        }
+
+        .history {
+            background-color: #1a1a1a;
+            padding: 30px;
+            border-radius: 10px;
+            margin-bottom: 40px;
+        }
+
+        .history h2 {
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+
+        .contact {
+            background-color: #1a1a1a;
+            padding: 30px;
+            border-radius: 10px;
+            max-width: 600px;
+            margin: 0 auto 40px;
+        }
+
+        .contact h2 {
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+
+        .contact input, .contact textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #FFFFFF;
+            border-radius: 5px;
+            background-color: #000000;
+            color: #FFFFFF;
+            font-size: 1em;
+        }
+
+        .contact button {
+            padding: 12px 24px;
+            background-color: #FFFFFF;
+            color: #000000;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .contact button:hover {
+            background-color: #d3d3d3;
+        }
+
+        footer {
+            background-color: #000000;
+            padding: 20px;
+            text-align: center;
+            font-size: 0.9em;
+            border-top: 1px solid #FFFFFF;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2em;
+            }
+            .hero img {
+                max-width: 250px;
+            }
+            nav a {
+                display: block;
+                margin: 10px 0;
+            }
+            .carousel {
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Gaviões da Fiel</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#history">História</a>
+            <a href="#contact">Contato</a>
+        </nav>
+    </header>
+
+    <div class="container" id="home">
+        <div class="hero">
+            <img src="https://logodownload.org/wp-content/uploads/2016/11/Corinthians-logo-escudo-3.png" alt="Escudo do Corinthians">
+            <p style="font-size: 1.3em; max-width: 800px; margin: 20px auto;">Bem-vindo ao site oficial dos Gaviões da Fiel, a maior torcida organizada do Corinthians! Somos a paixão que pulsa nas arquibancadas, a voz que nunca cala. Vai, Corinthians! 🏴⚽</p>
+        </div>
+
+        <div class="carousel">
+            <img src="https://i.pinimg.com/736x/0a/5e/3d/0a5e3d4b5c6d7e8f9a0b1c2d3e4f5g6h.jpg" alt="Torcida Gaviões da Fiel 1" class="active">
+            <img src="https://i.pinimg.com/736x/1b/2c/4e/1b2c4e5f6a7b8c9d0e1f2g3h4i5j.jpg" alt="Torcida Gaviões da Fiel 2">
+            <img src="https://i.pinimg.com/736x/2d/3e/5f/2d3e5f6g7h8i9j0k1l2m3n4o.jpg" alt="Torcida Gaviões da Fiel 3">
+            <button class="carousel-btn prev" onclick="changeSlide(-1)">&#10094;</button>
+            <button class="carousel-btn next" onclick="changeSlide(1)">&#10095;</button>
+        </div>
+
+        <div class="history" id="history">
+            <h2>Nossa História</h2>
+            <p>Fundada em 1969, os Gaviões da Fiel é a maior torcida organizada do Sport Club Corinthians Paulista. Com mais de 50 anos de história, os Gaviões representam a paixão e a dedicação da Fiel Torcida. Presentes em cada jogo, com bandeiras, cantos e energia, somos a alma do Timão nas arquibancadas. Nossa missão é apoiar o Corinthians incondicionalmente, levando a nação alvinegra a todos os cantos do Brasil e do mundo!</p>
+        </div>
+
+        <div class="contact" id="contact">
+            <h2>Fale com os Gaviões</h2>
+            <input type="text" placeholder="Seu Nome" disabled>
+            <input type="email" placeholder="Seu E-mail" disabled>
+            <textarea placeholder="Sua Mensagem" rows="5" disabled></textarea>
+            <button onclick="alert('Formulário desativado no GitHub Pages. Entre em contato via redes sociais!')">Enviar</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Gaviões da Fiel. Feito com paixão pela nação alvinegra.</p>
+    </footer>
+
+    <script>
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.carousel img');
+
+        function changeSlide(direction) {
+            slides[currentSlide].classList.remove('active');
+            currentSlide = (currentSlide + direction + slides.length) % slides.length;
+            slides[currentSlide].classList.add('active');
+        }
+
+        // Auto-slide every 5 seconds
+        setInterval(() => changeSlide(1), 5000);
+    </script>
+</body>
+</html>
